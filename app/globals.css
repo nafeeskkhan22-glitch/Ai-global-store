@@ -1,3 +1,4 @@
+
 @import "tailwindcss";
 
 :root {
@@ -49,4 +50,161 @@ img {
 .container {
   width: min(1200px, 92%);
   margin: 0 auto;
+}
+
+.topbar {
+  background: var(--navy);
+  color: white;
+  padding: 18px 5%;
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.hero {
+  background: linear-gradient(120deg, #071b36, #174b7e);
+  color: white;
+  padding: 75px 6%;
+  text-align: center;
+}
+
+.heroText {
+  max-width: 760px;
+  margin: auto;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 6vw, 55px);
+  margin: 0 0 18px;
+}
+
+.hero p {
+  line-height: 1.7;
+  color: #e1e8f2;
+}
+
+.goldButton,
+.orderButton {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  border: 0;
+  border-radius: 7px;
+  padding: 12px 20px;
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+.catalog {
+  max-width: 1200px;
+  margin: auto;
+  padding: 45px 4%;
+}
+
+.catalog h2,
+.about h2 {
+  color: var(--navy);
+  text-align: center;
+}
+
+.search {
+  display: block;
+  width: 100%;
+  max-width: 550px;
+  margin: 20px auto;
+  padding: 14px;
+  border: 1px solid #ccd4df;
+  border-radius: 8px;
+  background: white;
+}
+
+.categories {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 22px 0;
+}
+
+.categories button {
+  border: 1px solid var(--blue);
+  border-radius: 20px;
+  background: white;
+  color: var(--blue);
+  padding: 9px 16px;
+}
+
+.categories button.active {
+  background: var(--navy);
+  color: white;
+}
+
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.product {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 18px #071b3612;
+  border: 1px solid #e6eaf0;
+}
+
+.productArt {
+  min-height: 170px;
+  background: #edf2f8;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 55px;
+}
+
+.product h3 {
+  color: var(--navy);
+}
+
+.productCategory {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.product strong {
+  color: #9a7020;
+  font-size: 20px;
+}
+
+.orderButton {
+  width: 100%;
+  text-align: center;
+}
+
+.about {
+  background: white;
+  padding: 45px 7%;
+  text-align: center;
+  line-height: 1.8;
+}
+
+footer {
+  background: var(--navy);
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 50px 5%;
+  }
+
+  .catalog {
+    padding: 30px 4%;
+  }
 }
